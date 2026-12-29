@@ -10,15 +10,6 @@ My solutions to LeetCode problems, synced automatically with LeetHub.
 |:---:|:---:|:---:|:---:|:---:|
 | 1,702 | 580 | 326 | 241 | 13 |
 
-*As of December 2026.*
+## Language
 
-## Solutions
-
-| # | Problem | Difficulty |
-|:---:|---|:---:|
-| 109 | [Convert Sorted List to Binary Search Tree](./0109-convert-sorted-list-to-binary-search-tree) | Medium |
-| 3894 | [Traffic Signal Color](./3894-traffic-signal-color) | Easy |
-
-## Languages
-
-C++, Python, JavaScript
+C++
