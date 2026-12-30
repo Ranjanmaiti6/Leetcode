@@ -1,29 +1,21 @@
 # LeetCode Solutions
 
-My solutions to LeetCode problems, synced automatically with LeetHub.
+My C++ solutions to LeetCode problems, synced automatically with [LeetHub](https://github.com/QasimWani/LeetHub).
 
-**Ranjan Maiti** · [LeetCode](https://leetcode.com/u/ranjanmaiti6/) · [GitHub](https://github.com/Ranjanmaiti6) · [Website](https://www.ranjanmaiti.com/)
+## About Me
 
-## Language
+**Ranjan Maiti**  
+[LeetCode](https://leetcode.com/u/ranjanmaiti6/) · [GitHub](https://github.com/Ranjanmaiti6) · [LinkedIn](https://www.linkedin.com/in/ranjanmaiti6/)
 
-C++
+## Stats
 
-<!---LeetCode Topics Start-->
-# LeetCode Topics
-## Array
-|  |
-| ------- |
-| [2053-kth-distinct-string-in-an-array](https://github.com/Ranjanmaiti6/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
-## Hash Table
-|  |
-| ------- |
-| [2053-kth-distinct-string-in-an-array](https://github.com/Ranjanmaiti6/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
-## String
-|  |
-| ------- |
-| [2053-kth-distinct-string-in-an-array](https://github.com/Ranjanmaiti6/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
-## Counting
-|  |
-| ------- |
-| [2053-kth-distinct-string-in-an-array](https://github.com/Ranjanmaiti6/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
-<!---LeetCode Topics End-->
+- **Solved:** 550+ problems
+- **Contest rating:** 1701
+- **Language:** C++
+
+## Structure
+
+Each folder is one problem and contains:
+
+- the C++ solution
+- a `README.md` with the problem statement
