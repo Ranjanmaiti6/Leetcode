@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-My C++ solutions to LeetCode problems, synced automatically with [LeetHub](https://github.com/QasimWani/LeetHub).
+My C++ solutions to LeetCode problems, synced automatically.
 
 ## About Me
 
