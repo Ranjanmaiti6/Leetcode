@@ -9,8 +9,6 @@ My C++ solutions to LeetCode problems, synced automatically with [LeetHub](https
 
 ## Stats
 
-- **Solved:** 550+ problems
-- **Contest rating:** 1701
 - **Language:** C++
 
 ## Structure
