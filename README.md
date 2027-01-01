@@ -52,4 +52,12 @@ Each folder is one problem and contains:
 |  |
 | ------- |
 | [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/Ranjanmaiti6/Leetcode/tree/master/0865-smallest-subtree-with-all-the-deepest-nodes) |
+## Binary Search
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Ranjanmaiti6/Leetcode/tree/master/0278-first-bad-version) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Ranjanmaiti6/Leetcode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
