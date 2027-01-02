@@ -24,6 +24,7 @@ Each folder is one problem and contains:
 |  |
 | ------- |
 | [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/Ranjanmaiti6/Leetcode/tree/master/0865-smallest-subtree-with-all-the-deepest-nodes) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Ranjanmaiti6/Leetcode/tree/master/1796-second-largest-digit-in-a-string) |
 ## Tree
 |  |
 | ------- |
@@ -60,4 +61,8 @@ Each folder is one problem and contains:
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/Ranjanmaiti6/Leetcode/tree/master/0278-first-bad-version) |
+## String
+|  |
+| ------- |
+| [1796-second-largest-digit-in-a-string](https://github.com/Ranjanmaiti6/Leetcode/tree/master/1796-second-largest-digit-in-a-string) |
 <!---LeetCode Topics End-->
