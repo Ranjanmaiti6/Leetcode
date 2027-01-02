@@ -36,3 +36,19 @@ This repository tracks my problem-solving journey. Solutions are synced automati
 ⭐ Star this repo if you find it helpful
 
 </div>
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+|  |
+| ------- |
+| [0018-4sum](https://github.com/Ranjanmaiti6/Leetcode/tree/master/0018-4sum) |
+## Two Pointers
+|  |
+| ------- |
+| [0018-4sum](https://github.com/Ranjanmaiti6/Leetcode/tree/master/0018-4sum) |
+## Sorting
+|  |
+| ------- |
+| [0018-4sum](https://github.com/Ranjanmaiti6/Leetcode/tree/master/0018-4sum) |
+<!---LeetCode Topics End-->
