@@ -65,4 +65,16 @@ Each folder is one problem and contains:
 |  |
 | ------- |
 | [1796-second-largest-digit-in-a-string](https://github.com/Ranjanmaiti6/Leetcode/tree/master/1796-second-largest-digit-in-a-string) |
+## Array
+|  |
+| ------- |
+| [0015-3sum](https://github.com/Ranjanmaiti6/Leetcode/tree/master/0015-3sum) |
+## Two Pointers
+|  |
+| ------- |
+| [0015-3sum](https://github.com/Ranjanmaiti6/Leetcode/tree/master/0015-3sum) |
+## Sorting
+|  |
+| ------- |
+| [0015-3sum](https://github.com/Ranjanmaiti6/Leetcode/tree/master/0015-3sum) |
 <!---LeetCode Topics End-->
