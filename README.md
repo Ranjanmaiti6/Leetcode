@@ -69,10 +69,12 @@ Each folder is one problem and contains:
 |  |
 | ------- |
 | [0015-3sum](https://github.com/Ranjanmaiti6/Leetcode/tree/master/0015-3sum) |
+| [0031-next-permutation](https://github.com/Ranjanmaiti6/Leetcode/tree/master/0031-next-permutation) |
 ## Two Pointers
 |  |
 | ------- |
 | [0015-3sum](https://github.com/Ranjanmaiti6/Leetcode/tree/master/0015-3sum) |
+| [0031-next-permutation](https://github.com/Ranjanmaiti6/Leetcode/tree/master/0031-next-permutation) |
 ## Sorting
 |  |
 | ------- |
